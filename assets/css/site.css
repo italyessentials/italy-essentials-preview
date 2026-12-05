@@ -378,6 +378,17 @@ figcaption {
   stroke-linejoin: round;
   stroke-linecap: round;
 }
+/* Open lines use the same weight as outlined shapes */
+.illu-stroke, .illu-course, .illu-rib, .illu-water {
+  fill: none;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.illu-stroke { stroke: var(--ink); }
+.illu-course { stroke: var(--line); }
+.illu-rib { stroke: var(--panel); }
+.illu-water { stroke: var(--lagoon); }
 .diagram { border: var(--hairline) solid var(--line); border-radius: var(--radius-md); background: var(--bg); }
 
 /* Ordered day plan (day-trip pages) */
