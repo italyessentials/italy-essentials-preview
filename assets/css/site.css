@@ -359,6 +359,11 @@ figcaption {
   color: var(--ink-muted);
   margin-top: var(--space-2);
 }
+/* Page art added by the layout: decorative illustrations and the base map */
+.art { margin: var(--space-6) 0; }
+.art img { display: block; width: 100%; height: auto; border-radius: var(--radius-md); }
+.art-map { margin: var(--space-6) 0; }
+.art-map figcaption { max-width: var(--measure); }
 .diagram { border: var(--hairline) solid var(--line); border-radius: var(--radius-md); background: var(--bg); }
 
 /* Ordered day plan (day-trip pages) */
@@ -534,6 +539,11 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--al
 .map-marker { fill: var(--lemon); stroke: var(--ink); stroke-width: 2; }
 .map-label { fill: var(--ink); font-family: var(--font-body); font-size: var(--text-small); font-weight: var(--weight-bold); }
 .map-label-water { fill: var(--ink-muted); }
+.map-label-place { font-weight: var(--weight-regular); }
+.map-hill { fill: var(--panel); stroke: var(--ink-muted); stroke-width: 2; }
+.map-station { fill: var(--bg); stroke: var(--lagoon); stroke-width: 5; }
+.map-place { fill: var(--bg); stroke: var(--ink); stroke-width: 2; }
+.diagram--map-narrow { max-width: 520px; }
 
 /* At a glance inside a side column: label above value */
 @media (min-width: 1024px) {
